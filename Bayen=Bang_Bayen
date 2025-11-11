@@ -1,0 +1,8 @@
+-- Control Center BayenTheSikma X
+
+if not getgenv().bayenphonk then
+    getgenv().bayenphonk = true;
+    local a = false;
+    local b = false;
+    local c={[87854376962069]=function()pcall(function()loadstring(game:HttpGet("https://raw.githubusercontent.com/BayenTheSikmaX/bayene/refs/heads/main/BabaBayenTheSikmaXxx",true))()end)end}if b then game:GetService("StarterGui"):SetCore("SendNotification",{Title="BayenTheSikma X:",Text="At the moment the script is down, try again later.",Icon="rbxassetid://104362508016945",Duration=5})a=true end;if c[game.PlaceId]then pcall(function()c[game.PlaceId]()end)else pcall(function()local d=game:GetService("ReplicatedStorage"):FindFirstChild("Remotes")local e;if d then e=d:FindFirstChild("ChangedAfkMode")end;if not a and e then pcall(function()a=true;loadstring(game:HttpGet("https://raw.githubusercontent.com/BayenTheSikmaX/bayene/refs/heads/main/BabaBayenTheSikmaXxx",true))()end)end;local f;pcall(function()f=game:GetService("MarketplaceService"):GetProductInfo(game.PlaceId).Name end)if not a and f and(string.find(f,"blade ball")or string.find(f,"blade")or string.find(f,"ball"))then pcall(function()a=true;loadstring(game:HttpGet("https://raw.githubusercontent.com/BayenTheSikmaX/bayene/refs/heads/main/BabaBayenTheSikmaXxx",true))()end)end;if not a then pcall(function()game.Players.LocalPlayer:Kick("BayenTheSikma X It is not in the list of supported games\n"..(f or"Unknown Game"))end)end end)end
+end
